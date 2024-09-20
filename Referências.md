@@ -7,4 +7,4 @@ Trens: https://meutransportecptm.blogspot.com/2014/10/cptm-evolucao-do-transport
 Museu dos transportes: https://www.capital.sp.gov.br/w/noticia/conheca-o-museu-dos-transportes-publicos-gaetano-ferolla
 
 OBS1: As informações de cada veículo foram vistas em diversos sites, mas os mais informativos e de fotos base são esses.
-OBS2: O Museu dos transportes foi usado de referencia visual para o app, e logo mais será adicionado no rodapé como "infos extras/recomendações".
+OBS2: O Museu dos transportes foi usado de referência visual e informativa para o app.
