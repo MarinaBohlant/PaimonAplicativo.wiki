@@ -1,4 +1,4 @@
- #### `Protótipo e telas:`
+`Protótipo e telas:`
 - Nosso app será dividido em cinco telas, sendo elas:
 
 `TELA 1/ÍNICIO DO APP:`
