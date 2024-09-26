@@ -3,31 +3,24 @@
 
 `TELA 1/ÍNICIO DO APP:`
 
-<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20inicio.jpg" width= "350" height="600">
+<img src="https://github.com/user-attachments/assets/066e8a8b-1211-40b0-86c6-a7b9d62d8bf7" width= "350" height="500">
 
 
 `TELA 2/HOME DO APP`
 
-<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20home.jpg" width="350" height="600">
+<img src="https://github.com/user-attachments/assets/294f3b80-4272-4294-ad8d-da67bd88c57f" width= "350" height="500">
 
 
 `TELA 3/LINHA DO TEMPO`
 
-<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20tp.jpg" width="350" height="600">
+<img src="https://github.com/user-attachments/assets/cc847e4a-697a-46ea-a35e-471089b039c4" width= "350" height="500">
 
 
 
 `TELA 4/TRENS`
 
-<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20trens.jpg" widht="350" height="600">
+<img src="https://github.com/user-attachments/assets/ef96b980-2797-45b2-8c69-c1655d0d7df6" width= "350" height="500">
 
-
-
-
-
-`TELA 5/ÔNIBUS`
-
-<img src="https://github.com/MoisesdosSantosCruz/APP-Paimon/blob/main/imgs_app/tela%20onibus.jpg" widht="350" height="600">
 
 
 
