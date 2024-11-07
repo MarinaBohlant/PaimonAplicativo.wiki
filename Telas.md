@@ -28,9 +28,9 @@
 ### `INFOS GERAIS`
 * Cores usadas:
 * Bege: #FFE4B8
-* As cores escolhidas são baseadas na da Paimon, que são bege e rosa claro presentes na sua roupa.
-* Estrutura das telas: Focamos em uma interface simples, facilmente compreensível evitando a poluição visual caso contivesse muitas informações na tela e acabasse virando algo muito confuso ao usuário.
-* Movimentação das telas: Nossas telas são estáticas, então só é possível visualizar outra voltando para a aba home e selecionando a tela desejada.
+* As cores escolhidas são baseadas na da Paimon, que são bege e rosa claro presentes na sua roupa;
+* Estrutura das telas: Focamos em uma interface simples, facilmente compreensível evitando a poluição visual caso contivesse muitas informações na tela e acabasse virando algo muito confuso ao usuário;
+* Movimentação das telas: Nossas telas são estáticas, então só é possível visualizar as informações contidas na página de transportes;
 * Ferramenta usada para a realização do protótipo: Canva.
 
 
